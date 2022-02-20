@@ -21,6 +21,8 @@ We will need to make use of various tools and be efficient in our collaborative 
 
 We will hold each other accountable by trusting that we will perform the tasks that we were assigned, if not we are taking responsibility for what happened. 
 
+We have also agreed to get together and grab a few drinks or a meal sometime. 
+
 
 ***
 
