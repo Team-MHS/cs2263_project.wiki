@@ -4,6 +4,14 @@ _**Team Name**_: Team MHS
 ***
 
 
+_**Team Meeting Schedule**_: 
+Tuesday at 3:30 p.m.
+Thursday at 3:30 p.m.
+
+
+***
+
+
 Project Summary: We will be developing a digital version of the board game, Acquire. Our objectives are to make sure that we meet the Minimum Viable Product for the game: 
 
 * At least two people can play the game.
@@ -65,12 +73,5 @@ _**Communication Methods**_:
 **How will the team assign tasks during the project execution**:  Based on strengths and weaknesses. 
 
 **How will the team resolve disputes between team members**: The team leader will help everyone come to an agreement. 
-
-***
-
-
-_**Team Meeting Schedule**_: 
-Tuesday at 3:30 p.m.
-Thursday at 3:30 p.m.
 
  
