@@ -38,7 +38,9 @@ We have also agreed to get together and grab a few drinks or a meal sometime.
 _**Roles:**_
 
 **Team Leader**: Michael Esquivias
+
 **Person in charge of Git**: Michael Esquivias
+
 **Person in charge of design**: Hyunsu Kim
 
 **Person in charge of development**: Hyunsu Kim
