@@ -29,7 +29,7 @@ Using our own words:
 
 Additional two components: 
 
-* Each player starts with four $1,000 bills, three $500 bills, and five $100 bills to equal $6,000. 
+* In the beginning, the bank gives each player four $1,000 bills, three $500 bills, and five $100 bills to equal $6,000. 
 * In the beginning, each player is randomly assigned one tile, the player with the tile closest to the 'A' row goes first. If there is a tie, the player closest to the '1A' row goes first. 
 
 
