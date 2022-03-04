@@ -19,7 +19,7 @@ Using our own words:
 * There must be at least two players.
 * We must be able to provide the option to save and load games from savepoints. 
 * We must make player turns work correctly.
-* We must hand merge situations correctly.
+* We must handle merge situations correctly.
 * We need to have a system that correctly uses stocks and banking.
 * We need to make sure to implement game logic. 
 * Our game needs to have a GUI.
