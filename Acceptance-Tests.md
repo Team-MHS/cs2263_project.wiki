@@ -243,9 +243,9 @@ _**Acceptance Tests #10: Quit Game**_
 
 #3 <br />
 **GIVEN:** A player wants to quit the game. <br />
-**AND:** The player decides they want to keep playing instead. <br />
+**BUT:** The player decides they want to keep playing instead. <br />
 **AND:** The player cancels their exit choice. <br />
-**WHEN:** The player attempts to quit the game. <br />
+**WHEN:** The player attempts to resume the game. <br />
 **THEN:** The game will continue from that point. <br />
 *** 
 
