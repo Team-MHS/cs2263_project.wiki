@@ -45,7 +45,7 @@ Sequence Diagram for #3 (Buy Shares):
 Sequence Diagram for #4 (Sell Shares): 
 <br>
 
-(IMAGE HERE)
+![image](https://user-images.githubusercontent.com/98442060/159137450-f0db4a64-9146-40a6-bfab-4ba6a24eb289.png)
 
 <br>
 <br>
@@ -84,7 +84,7 @@ Sequence Diagram for #6 (Trade Shares):
 Sequence Diagram for #7 (Save Game): 
 <br>
 
-(IMAGE HERE)
+![image](https://user-images.githubusercontent.com/98442060/159137460-14df3e42-0560-49a4-97ee-b9b0a6355583.png)
 
 <br>
 <br>
@@ -123,7 +123,7 @@ Sequence Diagram for #9 (End Turn):
 Sequence Diagram for #10 (Quit Game): 
 <br>
 
-(IMAGE HERE)
+![image](https://user-images.githubusercontent.com/98442060/159137470-be635f54-d398-4afa-a4bf-b94a70531fff.png)
 
 <br>
 <br>
