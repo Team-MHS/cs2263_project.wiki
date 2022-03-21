@@ -157,7 +157,7 @@ Here is our updated class diagram:
 <br>
 
 ***
-UI Design: 
+## UI Design: 
 <br>
 
 This UI design is a welcome screen to the game: 
