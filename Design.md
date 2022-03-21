@@ -130,8 +130,51 @@ Sequence Diagram for #10 (Quit Game):
 
 ***
 
+## Implementation Class Diagram: 
+<br>
+
+![Team Project (1)](https://user-images.githubusercontent.com/98442060/159143874-48cdb3ad-613e-47ad-b29e-9d6018845431.png)
+
 <br>
 <br>
+
+***
+
+## Design Patterns: 
+
+<br>
+
+As a team, we decided on the adapter design pattern. I do not think that I implemented this right but I did give it a shot. We ended up adding a handful of other things that we did not document in our use cases. 
+
+<br>
+
+Here is our updated class diagram: 
+<br>
+
+![Team Project (2)](https://user-images.githubusercontent.com/98442060/159195612-c6bffb4b-b8a9-4edd-ba94-8bca4bc3e8be.png)
+
+<br>
+<br>
+
+***
+UI Design: 
+<br>
+
+This UI design is a welcome screen to the game: 
+<br>
+
+![image](https://user-images.githubusercontent.com/98442060/159196523-48ba0d5c-4552-42d7-af51-61c82f24beba.png)
+<br>
+<br>
+
+Here is the UI design that includes the game board: 
+<br>
+
+![image](https://user-images.githubusercontent.com/98442060/159196711-02e73506-11ac-43f2-9947-967e52952fe2.png)
+
+
+
+
 
 
 
